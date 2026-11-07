@@ -24,9 +24,9 @@ The project focuses on:
 
 ## Getting Started
 
-- **Learning Resources:** Browse the [[DeepSkills website](https://deeplumiere.github.io/DeepSkills/)](https://deeplumiere.github.io/DeepSkills/).
-- **Source Repository:** Explore the [[GitHub repository](https://github.com/DeepLumiere/DeepSkills)](https://github.com/DeepLumiere/DeepSkills).
-- **Issues & Suggestions:** Report errors, suggest improvements or request additions through [[GitHub Issues](https://github.com/DeepLumiere/DeepSkills/issues)](https://github.com/DeepLumiere/DeepSkills/issues).
+- **Learning Resources:** Browse the [DeepSkills website](https://deeplumiere.github.io/DeepSkills/).
+- **Source Repository:** Explore the [GitHub repository](https://github.com/DeepLumiere/DeepSkills).
+- **Issues & Suggestions:** Report errors, suggest improvements or request additions through [GitHub Issues](https://github.com/DeepLumiere/DeepSkills/issues).
 
 ## Tools & Workflow
 
